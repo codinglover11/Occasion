@@ -1,6 +1,6 @@
-# 🎉 Ocassion — Event Management Platform
+# 🎉 Occasion — Event Management Platform
 
-Ocassion is a modern web-based platform designed to simplify the process of planning and organizing events like weddings, birthdays, corporate events, concerts, and more. Users can explore services, browse vendor listings, and send event enquiries with ease.
+Occasion is a modern web-based platform designed to simplify the process of planning and organizing events like weddings, birthdays, corporate events, concerts, and more. Users can explore services, browse vendor listings, and send event enquiries with ease.
 
 ---
 
@@ -35,7 +35,7 @@ Ocassion is a modern web-based platform designed to simplify the process of plan
 
 | Area | Technology |
 |------|------------|
-| Frontend | React.js, JavaScript, HTML5, CSS3, Tailwind (optional future) |
+| Frontend | React.js, JavaScript, HTML5, CSS3 |
 | Build Tool | Vite |
 | Version Control | Git + GitHub |
 
