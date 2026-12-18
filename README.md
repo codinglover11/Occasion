@@ -4,11 +4,6 @@ Occasion is a modern web-based platform designed to simplify the process of plan
 
 ---
 
-## 🚀 Live Demo
-🔗 https://your-deployment-link-here.com  
-(Will update once deployed)
-
----
 
 ## 🖼️ Screenshots
 
